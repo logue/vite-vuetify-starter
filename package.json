@@ -1,6 +1,6 @@
 {
   "name": "vite-vuetify-starter",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "private": true,
   "description": "Vue3 Vuetify TypeScript Starter project for Vite.",
   "homepage": "https://github.com/logue/vite-vuetify-starter",
@@ -47,15 +47,15 @@
     "pinia-plugin-persistedstate": "^4.7.1",
     "resize-observer-polyfill": "^1.5.1",
     "vue": "^3.5.46",
-    "vue-router": "^5.5.1",
-    "vuetify": "^4.3.4"
+    "vue-router": "^5.6.0",
+    "vuetify": "^4.3.5"
   },
   "devDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
     "@playwright/test": "^1.65.1",
     "@tsconfig/node-lts": "^26.0.1",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vitest/coverage-v8": "catalog:",
     "@vue/test-utils": "^2.6.0",
@@ -65,21 +65,21 @@
     "eslint-plugin-security": "^4.2.1",
     "eslint-plugin-vuetify": "^2.7.3",
     "jsdom": "^31.0.1",
-    "npm-run-all2": "^9.0.4",
+    "npm-run-all2": "^9.1.0",
     "rimraf": "^6.1.4",
-    "rollup-plugin-visualizer": "^7.1.3",
+    "rollup-plugin-visualizer": "^7.3.0",
     "sass-embedded": "^1.108.2",
     "taze": "^21.3.0",
     "typescript": "^7.0.2",
     "vite": "catalog:",
-    "vite-plugin-checker": "^1.0.0",
+    "vite-plugin-checker": "^1.1.0",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vite-plugin-vuetify": "^2.1.3",
     "vite-plus": "catalog:",
     "vitest": "catalog:",
-    "vize": "^0.786.0"
+    "vize": "^0.821.0"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.25.1",
   "stackblitz": {
     "startCommand": "pnpm run test:run"
   }

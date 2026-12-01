@@ -11,9 +11,7 @@ interface Props {
 }
 
 /** Props */
-withDefaults(defineProps<Props>(), {
-  msg: 'Welcome to Vuetify.'
-});
+const { msg = 'Welcome to Vuetify.' } = defineProps<Props>();
 </script>
 
 <template>
