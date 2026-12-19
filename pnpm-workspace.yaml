@@ -8,10 +8,11 @@ minimumReleaseAge: 0
 allowBuilds:
   '@parcel/watcher': true
   core-js: true
-  unrs-resolver: true
 
 permissions:
   taze:
+    skills: true
+  vue-router:
     skills: true
 
 # If you use rust, comment out bellow:
@@ -19,8 +20,8 @@ permissions:
 #  enabled: true
 
 overrides:
-  minimatch: '>=11.0.12'
-  glob: '>=15.0.3'
+  minimatch: '>=11.0.19'
+  glob: '>=15.0.9'
   # vite plus
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
@@ -28,9 +29,9 @@ overrides:
   'vitest:peer': '*'
 
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
   vitest: 5.1.2
-  vite-plus: 1.10.0
+  vite-plus: 1.11.1
   '@vitest/coverage-v8': 5.1.2
 minimumReleaseAgeExclude:
   - vite-plus
@@ -43,7 +44,3 @@ minimumReleaseAgeExclude:
   - '@oxfmt/*'
   - vitest
   - '@vitest/*'
-
-skills:
-  dirs:
-    - .agents/skills

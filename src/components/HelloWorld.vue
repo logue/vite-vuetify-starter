@@ -98,7 +98,7 @@ const { msg = 'Welcome to Vuetify.' } = defineProps<Props>();
 
 <style scoped>
 .logo:hover {
-  filter: drop-shadow(0 0 1em #2196f3aa);
   will-change: filter;
+  filter: drop-shadow(0 0 1em #2196f3aa);
 }
 </style>
